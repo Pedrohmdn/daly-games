@@ -13,6 +13,17 @@ const nextConfig: NextConfig = {
       },
     },
   },
+
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "sujeitoprogramador.com",
+        port: "",
+      },
+    ],
+    qualities: [100],
+  },
 };
 
 export default nextConfig;
